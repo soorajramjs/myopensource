@@ -1,0 +1,27 @@
+{
+  "public": [
+    "docs/assets/**",
+    "docs/setup.md",
+    "README.md",
+    "LICENSE",
+    "SKILL.md",
+    "gateway.py",
+    "test_gateway.py",
+    ".gitignore"
+  ],
+  "private": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    ".claude/**",
+    ".cursor/**",
+    "**/*prompt*",
+    "prompts/**",
+    "**/prompts/**",
+    "logic/**",
+    "data/**",
+    "notes/**"
+  ],
+  "never": [],
+  "private_words": [],
+  "trusted_private_remotes": []
+}
