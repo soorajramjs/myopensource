@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://myopensource.vercel.app"><img src="https://img.shields.io/badge/website-MyOpenSource-1d4fa3?style=flat-square" alt="Website: MyOpenSource"></a>
   <img src="https://img.shields.io/badge/Claude-skill-0b0b0b?style=flat-square" alt="Claude skill">
   <img src="https://img.shields.io/badge/Python-3.9%2B-0b0b0b?style=flat-square" alt="Python 3.9 or newer">
   <img src="https://img.shields.io/badge/installs-none-0b0b0b?style=flat-square" alt="No other installs">
@@ -18,6 +19,7 @@
 </p>
 
 <p align="center">
+  <a href="https://myopensource.vercel.app">Website</a> ·
   <a href="#why">Why</a> ·
   <a href="#caveats">Caveats</a> ·
   <a href="#how-it-works">How it works</a> ·
@@ -31,6 +33,8 @@
 
 A Claude skill, plus one small Python file. It splits your project into two folders: one the world can see, and one that
 stays private. Then it checks every push, so the private half doesn't go out by mistake.
+
+Gateway is the tool behind [MyOpenSource](https://myopensource.vercel.app), where I explain why I think this matters.
 
 ## Why
 
@@ -79,7 +83,7 @@ my-project/                 private: you work here
 ## Run it
 
 ```
-git clone https://github.com/soorajramjs/gateway ~/.claude/skills/gateway
+git clone https://github.com/soorajramjs/myopensource ~/.claude/skills/gateway
 ```
 
 Then tell Claude: *"Use gateway on this project."* To run it without Claude, see [docs/setup.md](docs/setup.md).
